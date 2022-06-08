@@ -6,5 +6,7 @@
 * Alt + insert : 파일들이나 getter/setter/constructor 등등 만들 때 사용
 * Ctrl + Shift + Enter : 마지막에 세미콜론 찍어주는 엔터
 * Alt + Ctrl + V : 변수명, 타입 자동지정
+* Ctrl + D : 줄 복사
+* Alt + Enter : import랑 이것저것
 
 

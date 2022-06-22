@@ -8,5 +8,7 @@
 * Alt + Ctrl + V : 변수명, 타입 자동지정
 * Ctrl + D : 줄 복사
 * Alt + Enter : import랑 이것저것
+* Ctrl + W : 단어선택
+* Ctrl + Backspace : 한 단어 끝에서 입력하면 단어 다지움
 
 

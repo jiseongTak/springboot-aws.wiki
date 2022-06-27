@@ -10,5 +10,6 @@
 * Alt + Enter : import랑 이것저것
 * Ctrl + W : 단어선택
 * Ctrl + Backspace : 한 단어 끝에서 입력하면 단어 다지움
+* Ctrl + Alt + B : 구현체 보여주기
 
 
